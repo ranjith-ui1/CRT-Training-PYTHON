@@ -1,0 +1,44 @@
+pseudocodes: simple english steps representing 
+the program logic
+
+importance : to think logically
+1.Planning
+2.Logic building
+3.understanding the algorithm
+
+#structure of the pseudocodes
+
+ START
+step-1
+step-2
+step-3
+step-4
+ END
+
+Example: addition of two numbers
+
+ START
+ input the first number
+ input the second number
+ add both numbers 
+ Display the results
+ END
+
+#Write a pseudocode for avg of numbers
+
+ START
+ input the first number
+ input the second number
+ input the third number
+ sum  of three number
+ div of three number
+ Display the results
+ END
+
+#Square of a number
+
+ START
+ 
+
+
+#Area of a rectangle

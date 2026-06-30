@@ -1,0 +1,73 @@
+programming  needs some symbols to do operations
+
+Symbols ---> operators
+
+operators: perform the operations
+between the operands
+
+1.Arithmetic operators
+Addition --> +
+Substtraction --> -
+division --> /
+alaways returns the float value
+
+floor division ---> //
+rounds the value -->  removes the decimals
+Example:
+print(10//3)
+outpur: 3
+
+modular --> %
+returns --> remainder
+Example:
+print(10%3)
+output: 1
+
+power--> **
+Example: 2**3
+
+#Assignment operators:
+
+Equal = -->Assigns a value
++=
+-=
+*=
+/=
+%=
+
+
+total = total + 1
+total +=1
+
+comparsion & relational operators:
+to compare the values 
+and returns boolean values
+
+greater >
+smaller then <
+equality ==
+greater or equal >=
+less then or equal <=
+Not Equal !=
+
+
+Logical Operators?
+
+To check the multiple conditions:
+1. and --> & (When both of the conditions are true)
+2. or  --> |,`(Any one is true)
+3. not --> !(Opposite the result)
+
+#Bitwise Operators:
+computer understand 's 0's and 1's
+performs operations bit by bit :
+it compares each and every bit
+
+
+Operator   | Name
+&           Bitwise AND
+|            Bitwise or
+^            Bitwise XOR
+~            Bitwise Not
+<<           left shift
+>>           Right shift

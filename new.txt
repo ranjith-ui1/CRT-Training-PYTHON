@@ -1,0 +1,111 @@
+what is programming?
+
+what is python
+python is a high level dynamic programming 
+
+
+features
+
+easy to understand : line by line exc
+
+compiler ----> generate the bytecode 
+ 
+ execution flow of python                     
+                
+                
+                python programming
+                         |
+                    interpreter
+                          |
+                    bytecode (Intermediate) Portability becomes easier
+                          |
+                    (PVM) python virtual machine
+                          |
+                    machine language(Binary language)
+
+
+4 Dynamically typed:
+
+int a = 10 ;   c---- 4 bytes
+Dynamic memory allocaction:
+
+1 . free
+2.  mallocc
+3.  calloc
+4.  realloc
+
+Python: 
+  a = 20     python ---> int (28 bytes)
+
+    GC ---> Garbage collector
+    reference count ---->0 (Automatically freed )
+
+
+5.OOPS: To achivee the modular programming
+
+
+Data Types: 
+1.int
+2.float
+3.sets
+4.list
+5.none
+6.array
+7.dict
+8.tuple
+
+main data types:
+
+data types:
+
+1.numberic:int,float,complex
+2.sequence:list,tuple,range,strings
+3.boolean:bool
+4.sets :set,frozenset
+5.mapping :dict
+
+main primitive types:
+
+1.int :the whole numbers either -ve or +ve
+2.floot :decimal point number
+3.bool :true/false
+4.strings :'',"","""""",''''''
+5.none :
+ 
+ we need to find the first non repeating character?
+
+ in agiven string
+ 
+   string == sequence of characters
+
+   string  --> slicing
+
+    str = "a a b b c c h c c"
+           0 1 2 3 4 5 6 7 8
+      str[0] = a
+      str[1] = str[0]
+.............{h}
+
+R -->Read 10+10
+E -->Evaluate 
+p -->print
+L -->Loop
+
+
+#Divisible by 5
+a = int(input("Enter number"))
+if(a%5==0)
+      print("number is divisible by 5")
+else:
+    print("number is not divisible by 5)
+
+
+#Leap year ---?
+write a program to check whether in a given year
+is leap or not 
+conditions 
+1.divisible by 400
+or divisible by 4
+and should not divisible by 100
+
+a = int(input("Enter the))

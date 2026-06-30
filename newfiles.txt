@@ -1,0 +1,3 @@
+Rahul 500000
+Anjali 60000
+Ranjith 10000
